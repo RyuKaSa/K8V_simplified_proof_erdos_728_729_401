@@ -1,0 +1,11 @@
+name = "simplified_proof_erdos_728_729_401"
+defaultTargets = ["Proof"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Proof"
+roots = ["Proof", "Proof728", "Check"]
