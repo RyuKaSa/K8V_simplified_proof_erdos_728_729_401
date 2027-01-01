@@ -8,6 +8,8 @@ identifiers:
   - type: url
     value: "https://aixiv.online/abs/2701.00558"
     description: "aiXiv:2701.00558"
+doi: 10.5281/zenodo.25865237
+version: 1.0.0
 license: CC0-1.0
 date-released: 2027-01-01
 keywords: [factorials, binomial coefficients, Kummer's theorem, Erdős problems, Lean 4, proof simplification, AI-generated proof]

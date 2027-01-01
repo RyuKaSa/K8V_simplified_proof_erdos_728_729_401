@@ -1,5 +1,7 @@
 # K8V_simplified_proof_erdos_728_729_401: simplified Lean proofs of Erdős problems 728, 729 and 401
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25865237.svg)](https://doi.org/10.5281/zenodo.25865237)
+
 **Not a new theorem.** This repo does not solve an open problem. It has a shorter formal proof of known results (solved in January 2026 by K. Barreto and others, with AI systems).
 
 **Claim:** the Lean statements of Erdős problems [728](https://www.erdosproblems.com/728), [729](https://www.erdosproblems.com/729) and [401](https://www.erdosproblems.com/401) follow from one theorem.
@@ -57,4 +59,4 @@ The mathematics is due to others: see [novelty.md](novelty.md). This Lean proof 
 Part of the ProofArchive collection. Released under CC0 1.0 (public domain); see [LICENSE](LICENSE).
 The statements in `proof/Check.lean` are from [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) (Apache-2.0).
 Also on aiXiv: [aiXiv:2701.00558](https://aixiv.online/abs/2701.00558).
-Please cite with [CITATION.cff](CITATION.cff).
+Please cite with [CITATION.cff](CITATION.cff). Archived on Zenodo: [doi:10.5281/zenodo.25865237](https://doi.org/10.5281/zenodo.25865237) (release v1.0.0).
